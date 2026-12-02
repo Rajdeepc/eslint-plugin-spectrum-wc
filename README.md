@@ -299,6 +299,7 @@ html`<sp-action-menu label=${this.label}></sp-action-menu>`;
 
 ## Related
 
+- [Firefly integration validation](docs/firefly-validation.md) — compatibility trial results and known nested-component gaps
 - [Spectrum Web Components](https://opensource.adobe.com/spectrum-web-components/) — the component library
 - [eslint-plugin-lit-a11y](https://github.com/open-wc/open-wc/tree/master/packages/eslint-plugin-lit-a11y) — generic Lit accessibility rules
 - [axe-core](https://github.com/dequelabs/axe-core) — runtime accessibility testing
