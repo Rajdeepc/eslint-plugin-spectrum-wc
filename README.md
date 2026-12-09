@@ -219,6 +219,15 @@ html`<sp-action-menu label="Actions">
 | `<sp-dialog-wrapper>` | (any) | `hero`, `heading`, `button` (accepts `sp-button`) |
 | `<overlay-trigger>` | (any) | `click-content`, `hover-content`, `longpress-content` |
 
+## Copilot-assisted review
+
+For **Explain -> propose diff -> developer approval -> re-run lint**, use the
+local `swc-copilot` executable or the `eslint-plugin-spectrum-wc/copilot` API.
+The [complete workflow and public example](docs/copilot-workflow.md) describe
+capture, stale-context checks, explicit approval and genuine verification.
+Copilot supplies the explanation/proposal; the tool never calls a model or
+applies edits. Ordinary ESLint rule execution stays deterministic and offline.
+
 ## Architecture
 
 This plugin is **data-driven**. Rules are generated from component descriptors rather than hand-written per component:

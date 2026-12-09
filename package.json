@@ -9,18 +9,27 @@
     ".": {
       "import": "./dist/index.js",
       "types": "./dist/index.d.ts"
+    },
+    "./copilot": {
+      "types": "./dist/copilot.d.ts",
+      "import": "./dist/copilot.js"
     }
+  },
+  "bin": {
+    "swc-copilot": "./tools/copilot-lint.mjs"
   },
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
-    "dist"
+    "dist",
+    "tools/copilot-lint.mjs",
+    "docs/copilot-workflow.md"
   ],
   "scripts": {
     "build": "tsc",
     "prepublishOnly": "npm run build",
-    "test": "vitest run",
-    "test:watch": "vitest",
+    "test": "npm run build && vitest run",
+    "test:watch": "npm run build && vitest",
     "lint": "eslint src/ tests/",
     "typecheck": "tsc --noEmit"
   },
@@ -31,6 +40,7 @@
     "parse5": "^7.2.1"
   },
   "devDependencies": {
+    "@types/node": "^22.0.0",
     "@typescript-eslint/rule-tester": "^8.24.0",
     "@typescript-eslint/utils": "^8.24.0",
     "eslint": "^9.20.0",
