@@ -95,6 +95,10 @@ not apply. `verify` cannot prove an edit was approved or matches a proposed diff
 
 ## Complete public example
 
+For ready-to-run public fixtures and GitHub-import links, see the
+[StackBlitz examples](https://github.com/Rajdeepc/eslint-plugin-spectrum-wc/blob/rajdeepc-adobe-ai-assisted-lint-fixes/examples/copilot-review/README.md). These import and
+build this repository rather than relying on an unpublished npm beta.
+
 Create `eslint.config.mjs` in a consumer project:
 
 ```js

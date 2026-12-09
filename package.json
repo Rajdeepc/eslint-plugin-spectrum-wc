@@ -30,6 +30,10 @@
     "prepublishOnly": "npm run build",
     "test": "npm run build && vitest run",
     "test:watch": "npm run build && vitest",
+    "example:copilot": "npm run build && node examples/copilot-review/preview.mjs",
+    "example:picker": "npm run example:copilot -- picker.js",
+    "example:button": "npm run example:copilot -- button.js",
+    "example:combined": "npm run example:copilot -- combined.js",
     "lint": "eslint src/ tests/",
     "typecheck": "tsc --noEmit"
   },
